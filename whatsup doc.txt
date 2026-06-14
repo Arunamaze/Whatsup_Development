@@ -11,3 +11,7 @@ whats up upi
 hiding the lastseen
 
 spilt add
+
+add pay 
+
+add status
